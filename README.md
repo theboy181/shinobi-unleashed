@@ -4,7 +4,7 @@
 
 Shinobi on the Master System is one of my favourite ports. Shinobi Unleashed improves its gameplay and graphics and brings it up to the quality it deserves. It is still a Master System game: every change runs on the original 8-bit hardware design. No emulator tricks are required.
 
-**Follow the project and support it:** **[linktr.ee/theboy181](https://linktr.ee/theboy181)**
+**Follow the project and support it:** **[linktr.ee/theboy181](https://linktr.ee/theboy181)** · **[YouTube: @theboy181](https://www.youtube.com/@theboy181)**
 
 ![Shinobi Unleashed: The Street](screenshots/street-scroll.gif)
 
@@ -99,7 +99,7 @@ Original on the left, Unleashed on the right.
 
 Fan projects like Shinobi Unleashed take hundreds of hours. If you enjoyed it, please consider supporting the work: follow along, share it, or leave a tip if you can.
 
-**[linktr.ee/theboy181](https://linktr.ee/theboy181)**
+**[linktr.ee/theboy181](https://linktr.ee/theboy181)** · **[YouTube: @theboy181](https://www.youtube.com/@theboy181)**
 
 ## Credits
 
