@@ -69,7 +69,7 @@ Original on the left, Unleashed on the right.
 
 ## Patching
 
-1. Start with **Shinobi (USA, Europe) (Rev 1)**. It must match these hashes:
+1. Start with **Shinobi (USA, Europe, Brazil) (Rev 1)**. It must match these hashes:
 
    | | |
    |---|---|
